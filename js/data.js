@@ -1,16 +1,20 @@
+// Text is paraphrased from the sources listed with each fabric.
 const FABRICS = [
-    {
-
-        id: "kente",
-        name: "Kente",
-        country: "Ghana",
-        region: "West Africa",
-        look: "Geometric",
+  {
+    id: "kente",
+    name: "Kente",
+    country: "Ghana",
+    region: "West Africa",
+    look: "Geometric",
     colours: ["Gold", "Red", "Green", "Black"],
     image: "images/kente.jpg",
-    made: "Narrow strips are woven on a loom, then sewn together edge to edge to form a larger cloth.",
-    meaning: "Colours and patterns carry meanings, such as gold for status and wealth, and green for growth.",
-    origin: "Ghana, traditionally woven by the Ashanti and Ewe peoples, and historically linked to royalty."
+    made: "Narrow strips are woven on a small double-heddle handloom, traditionally by men, then stitched together to form a larger cloth.",
+    meaning: "Weaves, patterns and colours often carry symbolic meaning. Many patterns are given names, usually by the weaver, based on proverbs, current events or everyday objects.",
+    origin: "Traditionally made and worn by the Asante and Ewe peoples, mainly in what is now Ghana. Historically it was reserved for royalty and the elite.",
+    sources: [
+      { title: "Victoria and Albert Museum: Kente (O263818)", url: "https://collections.vam.ac.uk/item/O263818" },
+      { title: "Victoria and Albert Museum: Kente textile (O164606)", url: "https://collections.vam.ac.uk/item/O164606/kente-textile-unknown" }
+    ]
   },
   {
     id: "adire",
@@ -20,9 +24,13 @@ const FABRICS = [
     look: "Abstract",
     colours: ["Blue", "White"],
     image: "images/adire.jpg",
-    made: "Patterns are made by tying, stitching or painting a resist onto cloth before dyeing it in indigo.",
-    meaning: "Designs often carry names and meanings, and can reflect proverbs, objects or everyday life.",
-    origin: "Yoruba communities in south-western Nigeria, with Abeokuta well known for it."
+    made: "Patterns are made by tying, stitching or painting starch onto cotton cloth as a resist, before dyeing it in indigo.",
+    meaning: "Patterns are given names, which often vary from town to town and change over time. Many designs relate to specific proverbs and events.",
+    origin: "Traditionally made and worn by women in the Yoruba region of south-western Nigeria, with Ibadan well known for hand-painted cloth.",
+    sources: [
+      { title: "Victoria and Albert Museum: Adire, tied and dyed indigo textiles", url: "https://www.vam.ac.uk/articles/adire-tied-and-dyed-indigo-textiles" },
+      { title: "Victoria and Albert Museum: Adire cloth (O297293)", url: "https://collections.vam.ac.uk/item/O297293" }
+    ]
   },
   {
     id: "bogolan",
@@ -32,9 +40,12 @@ const FABRICS = [
     look: "Geometric",
     colours: ["Brown", "Black", "Cream"],
     image: "images/bogolan.jpg",
-    made: "Handwoven cotton strips are dyed with plant extracts, then patterns are painted on with fermented mud.",
-    meaning: "Patterns can carry symbolic messages about history, protection and social life.",
-    origin: "Mali, associated with the Bamana people."
+    made: "Strips of woven cotton are joined into a cloth, which is painted with an iron-rich mud. Traditionally women painted it by hand; in cities it is often stamped by men.",
+    meaning: "Symbolic designs carry visual messages, and some represent historical events. The cloth was once worn as protection.",
+    origin: "Mali, where it is associated with the Bamana people.",
+    sources: [
+      { title: "Fashion Institute of Technology, Fashion History Timeline: Bogolanfini", url: "https://fashionhistory.fitnyc.edu/bogolanfini/" }
+    ]
   },
   {
     id: "kuba",
@@ -44,9 +55,13 @@ const FABRICS = [
     look: "Geometric",
     colours: ["Tan", "Black", "Rust"],
     image: "images/kuba.jpg",
-    made: "Raffia palm fibre is woven into panels, then decorated with embroidery and applique, often by women.",
-    meaning: "Complex geometric patterns signal status and are used in ceremonies and dress.",
-    origin: "The Kuba kingdom in the Democratic Republic of the Congo."
+    made: "Men weave raffia palm fibre on hand looms to make the base cloth. Women then decorate it with embroidery, appliqué and a dense cut pile.",
+    meaning: "Kuba cloth was a sign of status and wealth. It was displayed at funerals, and small squares were historically used as currency.",
+    origin: "The ancient Kuba kingdom of central Africa, in what is now the Democratic Republic of the Congo.",
+    sources: [
+      { title: "Victoria and Albert Museum: Kuba cloth (O89315)", url: "https://collections.vam.ac.uk/item/O89315/kuba-cloth-kuba-cloth-unknown" },
+      { title: "Palmer Museum of Art, Penn State: African Brilliance, catalogue 36", url: "https://exhibitions.psu.edu/s/african-brilliance/page/catalogue-36" }
+    ]
   },
   {
     id: "waxprint",
@@ -56,9 +71,13 @@ const FABRICS = [
     look: "Floral",
     colours: ["Teal", "Orange", "Red"],
     image: "images/waxprint.jpg",
-    made: "Wax is applied to cotton in a pattern, then the cloth is dyed, leaving bright, crisp designs. It is now made industrially.",
-    meaning: "Many prints carry names and sayings, and are worn to send messages about status, events or personality.",
-    origin: "Popular across West and Central Africa, with a history linked to Indonesian batik, Dutch trade and African markets."
+    made: "A batik-inspired cloth with roots in Indonesian batik. Today it is made industrially, for example by the Dutch firm Vlisco.",
+    meaning: "Many prints were given names and stories by the women who sold them, so a print could say something about the person wearing it.",
+    origin: "Batik from Java was traded on Dutch ships, and batik-style prints became popular in West and Central Africa.",
+    sources: [
+      { title: "Victoria and Albert Museum blog: Fabric of the African diaspora", url: "https://www.vam.ac.uk/blog/museum-life/fabric-of-the-african-diaspora" },
+      { title: "WIPO: The fabled cloth and its IP future", url: "https://www.wipo.int/web/ip-advantage/w/stories/the-fabled-cloth-and-its-ip-future" }
+    ]
   }
 ];
 
