@@ -31,13 +31,12 @@ A static website about African textiles (Kente, Kuba, Bogolan, Adire, wax print)
 - My own code and writing: MIT (`LICENSE`).
 - The fabric photos keep their own Creative Commons licences. Do not describe the whole repository as MIT.
 
-## Current milestone: publish-ready
+## Milestone complete: publish-ready
 
-Done: git history, tag, credits file, `index.html` rename and link fixes, `LICENSE` (MIT), "Image credits" footer link on every page, footer wording, fabric text based on confirmed sources (listed on the profile pages).
-To do, in this order:
-1. Write `README.md`: what it is, a screenshot, how to run it, a licence and credits note, known limitations.
-2. Enable GitHub Pages (I do this in the repository settings).
-3. Check nothing sensitive remains: search for personal information, my Windows username and `HomePage.html`.
+Live site: https://defou125.github.io/Threads-of-Africa/
+
+Done: git history, tag, credits file, `index.html` rename and link fixes, `LICENSE` (MIT), "Image credits" footer link on every page, footer wording, fabric text based on confirmed sources (listed on the profile pages), `README.md`, GitHub Pages, and a check for sensitive content (current files are clean; old commits are left as they are).
+Later: add a screenshot to `README.md` and write a more detailed README.
 
 ## Known issues, for later milestones
 

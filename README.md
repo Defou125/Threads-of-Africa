@@ -4,7 +4,7 @@ A small static website about five African textile traditions: Kente, Adire, Bogo
 
 <!-- TODO: add a screenshot, e.g. ![Threads of Africa home page](docs/screenshot.png) -->
 
-<!-- TODO: add the live link once GitHub Pages is enabled -->
+**Live site:** https://defou125.github.io/Threads-of-Africa/
 
 ## What is on the site
 
