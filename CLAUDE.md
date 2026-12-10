@@ -33,13 +33,11 @@ A static website about African textiles (Kente, Kuba, Bogolan, Adire, wax print)
 
 ## Current milestone: publish-ready
 
-Done: git history, tag, credits file, `index.html` rename and link fixes.
+Done: git history, tag, credits file, `index.html` rename and link fixes, `LICENSE` (MIT), "Image credits" footer link on every page, footer wording, fabric text based on confirmed sources (listed on the profile pages).
 To do, in this order:
-1. Add `LICENSE` (MIT).
-2. Add an "Image credits" link in the footer of every page, pointing to `CREDITS.md`.
-3. Write `README.md`: what it is, a screenshot, how to run it, a licence and credits note, known limitations.
-4. Enable GitHub Pages (I do this in the repository settings).
-5. Check nothing sensitive remains: search for personal information, my Windows username and `HomePage.html`.
+1. Write `README.md`: what it is, a screenshot, how to run it, a licence and credits note, known limitations.
+2. Enable GitHub Pages (I do this in the repository settings).
+3. Check nothing sensitive remains: search for personal information, my Windows username and `HomePage.html`.
 
 ## Known issues, for later milestones
 
@@ -49,7 +47,6 @@ To do, in this order:
 - An unknown `?fabric=` value silently falls back to Kente.
 - The quiz hard-codes five questions.
 - Images total about 2.5 MB and need compressing.
-- Some cultural claims have no cited source.
 - There are no automated tests.
 
 After any accessibility fix, rerun the axe scan and report the numbers.
