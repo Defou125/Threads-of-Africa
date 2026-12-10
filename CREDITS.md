@@ -14,8 +14,8 @@ The site's own code is licensed separately (see `LICENSE`).
 - Title: BogolanMali1
 - Credit: BluesyPete (the file's embedded data says LesFreslonBaladeurs)
 - Source: https://commons.wikimedia.org/wiki/File:BogolanMali1.JPG
-- Licence:  CC BY 3.0, https://creativecommons.org/licenses/by/3.0/
-- Changes: none
+- Licence: CC BY-SA 3.0, https://creativecommons.org/licenses/by-sa/3.0/
+- Changes: resized from 2312x1671 to 1920x1388
 
 ### kente.jpg
 - Title: Traditional Kente of Volta region
