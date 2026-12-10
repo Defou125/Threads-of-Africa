@@ -40,7 +40,7 @@ const FABRICS = [
     look: "Geometric",
     colours: ["Brown", "Black", "Cream"],
     image: "images/bogolan.jpg",
-    made: "Strips of woven cotton are joined into a cloth, which is painted with an iron-rich mud. Traditionally women painted it by hand; in cities it is often stamped by men.",
+    made: "Strips of woven cotton are joined into a cloth, which is painted with an iron-rich mud. Traditionally women painted it by hand outside the cities; newer bogolan made in cities is typically stamped by men.",
     meaning: "Symbolic designs carry visual messages, and some represent historical events. The cloth was once worn as protection.",
     origin: "Mali, where it is associated with the Bamana people.",
     sources: [
@@ -73,7 +73,7 @@ const FABRICS = [
     image: "images/waxprint.jpg",
     made: "A batik-inspired cloth with roots in Indonesian batik. Today it is made industrially, for example by the Dutch firm Vlisco.",
     meaning: "Many prints were given names and stories by the women who sold them, so a print could say something about the person wearing it.",
-    origin: "Batik from Java was traded on Dutch ships, and batik-style prints became popular in West and Central Africa.",
+    origin: "Batik from Java was sold internationally by the Dutch. Dutch-made batik-style prints then found a market in West and Central Africa.",
     sources: [
       { title: "Victoria and Albert Museum blog: Fabric of the African diaspora", url: "https://www.vam.ac.uk/blog/museum-life/fabric-of-the-african-diaspora" },
       { title: "WIPO: The fabled cloth and its IP future", url: "https://www.wipo.int/web/ip-advantage/w/stories/the-fabled-cloth-and-its-ip-future" }
