@@ -11,6 +11,19 @@ document.getElementById("txt-made").textContent = fabric.made;
 document.getElementById("txt-meaning").textContent = fabric.meaning;
 document.getElementById("txt-origin").textContent = fabric.origin;
 
+// List the sources for this fabric's text
+const sourceList = document.getElementById("txt-sources");
+fabric.sources.forEach(function (source) {
+  const item = document.createElement("li");
+  const link = document.createElement("a");
+  link.href = source.url;
+  link.textContent = source.title;
+  link.target = "_blank";
+  link.rel = "noopener";
+  item.appendChild(link);
+  sourceList.appendChild(item);
+});
+
 const img = document.getElementById("profile-img");
 img.src = fabric.image;
 img.alt = fabric.name + " fabric pattern";
